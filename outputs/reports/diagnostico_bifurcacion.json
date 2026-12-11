@@ -1,0 +1,13 @@
+{
+  "modelo_sde": "dX_t = (mu + alpha * X_t - beta * X_t^3) dt + sigma * dW_t",
+  "parametros_fijos": {
+    "mu": 0.02,
+    "beta": 1.0,
+    "sigma": 0.5,
+    "umbral_ruina": -0.35
+  },
+  "umbral_alerta_tbi": 0.25,
+  "alpha_critico_detectado": 0.6,
+  "total_regimenes_evaluados": 13,
+  "regimenes_bifurcados": 6
+}
