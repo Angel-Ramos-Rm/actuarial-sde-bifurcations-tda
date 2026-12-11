@@ -1,0 +1,26 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Salidas generadas dinámicamente (se mantienen carpetas con .gitkeep)
+outputs/figures/*.png
+outputs/reports/*.csv
+outputs/reports/*.json
+data/processed/*.csv
+
+# Sistemas operativos y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
